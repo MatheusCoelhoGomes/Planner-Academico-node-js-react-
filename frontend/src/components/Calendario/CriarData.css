@@ -1,68 +1,16 @@
-.form-overlay {
-    position: fixed;
-    inset: 0;
-    z-index: 100;
-    background-color: rgba(0, 0, 0, 0.6);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
 
-.form-data {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    width: 30%;
-    overflow-y: auto;
-    overflow-x: hidden;
-    box-sizing: border-box;
-    padding: 16px 24px 24px;
-    background-color: #0f0f14;
-    border: 1px solid #ffffff2e;
-    border-radius: 16px;
-    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
-}
 
-.cabecalho {
-    display: flex;
-    justify-content: flex-end;
-    margin-bottom: 8px;    
-}
 
-.form-container {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-}
 
-.select {
-    display: flex;
-    gap: 8px;
-    padding: 4px;
-    background-color: #07070a;
-    border: 1px solid #ffffff1f;
-    border-radius: 12px;
-}
 
-.select button {
-    flex: 1;
-    height: 38px;
-    padding: 0 12px;
-    background-color: transparent;
-    border: none;
-    border-radius: 10px;
-    cursor: pointer;
-    transition: background-color 0.2s, color 0.2s;
-}
-
-.select button.ativo {
-    background-color: #ffffff46;
-    color: #07070a;
-    font-weight: 600;
+.form-container{
+    margin-top: 10px;
+    max-width: 80%;
 }
 
 .form-container h1 {
-    margin: 0;
+    margin: 0 0 5px 0;
+    
     font-size: 1.25rem;
     color: #fff;
     text-align: center;
@@ -83,7 +31,6 @@
     border: 1px solid #ffffff2e;
     border-radius: 8px;
     font-size: 0.95rem;
-    outline: none;
     transition: border-color 0.2s;
 }
 
