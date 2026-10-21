@@ -1,0 +1,43 @@
+
+
+
+
+
+.form-container{
+    margin-top: 10px;
+    max-width: 80%;
+}
+
+.form-container h1 {
+    margin: 0 0 5px 0;
+    
+    font-size: 1.25rem;
+    color: #fff;
+    text-align: center;
+}
+
+.form-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form-container input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    background-color: #07070a;
+    color: #fff;
+    border: 1px solid #ffffff2e;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    transition: border-color 0.2s;
+}
+
+.form-container input::placeholder {
+    color: #ffffff70;
+}
+
+.form-container input:focus {
+    border-color: #ffffffa0;
+}
