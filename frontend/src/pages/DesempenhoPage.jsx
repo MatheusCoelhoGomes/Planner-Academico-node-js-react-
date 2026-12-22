@@ -3,8 +3,9 @@ import './DesempenhoPage.css'
 
 const DesempenhoPage = () => {
     return(
-        <div>
-            <h1>Desempenho</h1>
+        <div className="desempenho-container">
+            <notas/>
+            <faltas/>
         </div>
     )
 }

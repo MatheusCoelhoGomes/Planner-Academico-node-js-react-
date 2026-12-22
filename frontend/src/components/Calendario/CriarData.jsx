@@ -22,7 +22,7 @@ const CriarData = () => {
     return (
         <>
             <div className="form-container">
-                <h1>Criar Tarefa</h1>
+                <h1>Nova Tarefa</h1>
                 <FormDataTarefa />
             </div>
 

@@ -2,7 +2,6 @@ import React from "react"
 import { createBrowserRouter, RouterProvider, Outlet} from 'react-router-dom'
 
 import NavBar from "./components/NavBar/NavBar.jsx"
-import NotasPage from "./pages/NotasPage.jsx"
 import DesempenhoPage from "./pages/DesempenhoPage.jsx"
 import AgendaPage from "./pages/AgendaPage.jsx"
 
@@ -22,10 +21,6 @@ const router = createBrowserRouter([
         path: '/',
         element: <Layout />,
         children: [
-            {
-                  path: '/Notas',
-                element: <NotasPage />,
-            },
             {
                 path: '/Desempenho',
                 element: <DesempenhoPage />
