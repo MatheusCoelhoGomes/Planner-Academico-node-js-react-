@@ -1,0 +1,9 @@
+.desempenho-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+    margin: 2em ;
+    width: 95%;
+    height: 95%; 
+}
+
